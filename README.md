@@ -83,3 +83,4 @@ ASGSV 是一款 Windows 桌面工具，为《鸣潮》没有原声的中文对�
 任务包的台词清单和录音位于 ZIP 内的 `game-data/wuwa/voice-pack/`。
 
 本项目是玩家制作的非官方工具。随包语音为 AI 配音，游戏、角色和剧情归各自权利人所有。[第三方组件说明](THIRD_PARTY_NOTICES.md)
+<img width="182" height="59" alt="image" src="https://github.com/user-attachments/assets/38789fe1-d918-4714-a9ec-3e0d7368738b" />
